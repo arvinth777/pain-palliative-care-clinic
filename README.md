@@ -1,7 +1,6 @@
 # Salem Pain Clinic Website
 
-A professional, premium medical website designed for **Dr. G.P. Kirupakaran's Pain Management & Palliative Care Clinic** in Salem, Tamil Nadu.
-
+A professional, premium medical website designed for XXXXX
 This project is a modern, mobile-first web application featuring an Apple-inspired glassmorphism design, smooth animations, and a fully responsive layout. It serves as the digital front door for the clinic, providing patients with service details, doctor credentials, and easy contact options.
 
 ##  Key Features
